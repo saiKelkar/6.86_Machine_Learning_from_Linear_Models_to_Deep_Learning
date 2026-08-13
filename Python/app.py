@@ -41,3 +41,34 @@ print(ceil(3.77))
 print(sqrt(49))
 
 # Input from user
+name =input("Enter your name: ")
+print(f"Hello {name}!")
+
+# Calculator
+num1 = input("X: ")
+num2 = input("Y: ")
+addition_result = float(num1) + float(num2)
+multiplication_result = float(num1) * float(num2)
+division_result = float(num1) / float(num2)
+subtraction_result = float(num1) - float(num2)
+operation = input("Enter operation (+, -, *, /): ")
+
+if operation == "+":
+    print(f"{num1} + {num2} = {addition_result}")
+elif operation == "-":
+    print(f"{num1} - {num2} = {subtraction_result}")
+elif operation == "*":
+    print(f"{num1} * {num2} = {multiplication_result}")
+elif operation == "/":
+    print(f"{num1} / {num2} = {division_result}")
+else:
+    print("Invalid operation")
+
+# Mad Libs Game
+color = input("Enter a color: ")
+plural_noun = input("Enter a plural noun: ")
+celebrity = input("Enter a celebrity: ")
+
+print(f"Roses are {color}")
+print(f"{plural_noun} are blue")
+print(f"I love {celebrity}")
