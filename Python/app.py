@@ -100,4 +100,17 @@
 # coordinates2.append((1, 2))
 # print(coordinates2)
 
-# Functions
+# # Functions
+# def say_hi(name, age):
+#     print(f"Hello {name}, you are {age} years old.")
+
+# name = input("Enter your name: ")
+# age = input("Enter your age: ")
+# say_hi(name, age)
+
+# # Return Statement
+# def cube(num):
+#     return num * num * num
+
+# print(cube(3))
+
