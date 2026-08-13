@@ -91,4 +91,13 @@
 # friends2 = friends.copy()
 # print(friends2)
 
-# Tuples
+# # Tuples
+# coordinates = (4, 5)
+# coordinates2 = [(4, 5), (6, 7), (80, 34)]
+# print(coordinates[0])
+# print(coordinates2[1][0])
+
+# coordinates2.append((1, 2))
+# print(coordinates2)
+
+# Functions
